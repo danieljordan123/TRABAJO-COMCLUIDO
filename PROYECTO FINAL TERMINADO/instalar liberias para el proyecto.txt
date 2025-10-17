@@ -1,0 +1,7 @@
+instalar librerías
+
+pip install matplotlib
+pip install pillow
+pip install reportlab
+pip install fpdf
+python -m pip install ipykernel -U --user
